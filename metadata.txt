@@ -1,0 +1,8 @@
+Usecase: ingame,obs-overlay
+Name: ManiaSimpleOverlay
+Version: 1.0.0
+Author: 2ky, Xc165543337
+CompatibleWith: tosu
+Resolution: 520x240
+authorLinks: https://github.com/2222zz, https://github.com/xc165543337
+Notes: Originally created by 2ky (sky/@s2skky) at https://github.com/2222zz/osu-custom-overlay. Refactored and adapted for tosu by Xc165543337.
